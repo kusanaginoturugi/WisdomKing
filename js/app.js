@@ -94,7 +94,7 @@ const services = [
       modern: '護摩供 代理奉納'
     },
     englishName: 'Hachidai Myōō Goma — Proxy Dedication',
-    href: 'https://dedications.showway.biz/',
+    href: 'https://dedications.kusanaginoturugi.workers.dev/',
     description: {
       classic: ['八大明王護摩供のFAX申込書をもとに、祈願内容・施主情報を入力・登録するシステムです。'],
       modern: ['FAX申込書をもとに、申込内容と申込者情報を入力・登録するシステムです。']

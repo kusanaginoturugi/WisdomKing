@@ -36,3 +36,7 @@ repo ルートに `_headers` を追加した。
 
 - ローカル: `wrangler pages dev` で `_headers` が付くことを確認した。headless Chromium で CSP 違反 0 件、9 サービスすべて「稼働中」、Web フォントの読み込みを確認した。
 - push 後: CI、CodeQL、Cloudflare Pages、Dependabot がすべて成功した。本番 (`https://wisdomking.pages.dev/`) でヘッダーが付き、CSP 違反 0 件、9 サービスすべて「稼働中」であることを確認した。CodeQL の open なアラートは 0 件。
+
+## 2026-12-08 代理奉納の URL 変更
+
+- 代理奉納が Workers 版に移ったので、`js/app.js` のカードと `_headers` の `connect-src` を `https://dedications.showway.biz` から `https://dedications.kusanaginoturugi.workers.dev` に変えた。旧 URL も Redirect Rule で新 URL へ 302 で飛ぶ。
