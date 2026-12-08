@@ -40,3 +40,4 @@ repo ルートに `_headers` を追加した。
 ## 2026-12-08 代理奉納の URL 変更
 
 - 代理奉納が Workers 版に移ったので、`js/app.js` のカードと `_headers` の `connect-src` を `https://dedications.showway.biz` から `https://dedications.kusanaginoturugi.workers.dev` に変えた。旧 URL も Redirect Rule で新 URL へ 302 で飛ぶ。
+- 道具一括注文も workers.dev に移したので、カードと `connect-src` を `https://bulkpurchase-worker.myouougoma.workers.dev` に変えた。旧 `bulkpurchase.showway.biz` は Redirect Rule で 302。

@@ -79,7 +79,7 @@ const services = [
       modern: '道具一括注文'
     },
     englishName: 'Bulk Item Order System',
-    href: 'https://bulkpurchase.showway.biz',
+    href: 'https://bulkpurchase-worker.myouougoma.workers.dev/',
     description: {
       classic: ['仏具・法具などの道具を一括でご注文いただけるシステムです。', 'まとめて発注・在庫管理にご利用ください。'],
       modern: ['備品・道具をまとめて発注できるシステムです。', '一括注文・在庫管理に対応しています。']
