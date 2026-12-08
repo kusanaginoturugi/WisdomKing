@@ -41,3 +41,4 @@ repo ルートに `_headers` を追加した。
 
 - 代理奉納が Workers 版に移ったので、`js/app.js` のカードと `_headers` の `connect-src` を `https://dedications.showway.biz` から `https://dedications.kusanaginoturugi.workers.dev` に変えた。旧 URL も Redirect Rule で新 URL へ 302 で飛ぶ。
 - 道具一括注文も workers.dev に移したので、カードと `connect-src` を `https://bulkpurchase-worker.myouougoma.workers.dev` に変えた。旧 `bulkpurchase.showway.biz` は Redirect Rule で 302。
+- 第32回八大明王護摩供 参加管理 (`https://hachidai-myouou-gomaku.myouougoma.workers.dev/`) のカードを代理奉納の次に追加し、`connect-src` にホストを足した。

@@ -103,6 +103,21 @@ const services = [
     action: { classic: '入力する', modern: '入力' }
   },
   {
+    icon: '📋',
+    name: {
+      classic: ['第32回八大明王護摩供', '参加管理'],
+      modern: '護摩供 参加管理'
+    },
+    englishName: 'Hachidai Myōō Goma — Participation',
+    href: 'https://hachidai-myouou-gomaku.myouougoma.workers.dev/',
+    description: {
+      classic: ['第32回八大明王護摩供（2027年5月15日・16日）の参加者を登録するシステムです。', '前日・当日の参加、食事、希望部署をご入力ください。'],
+      modern: ['第32回八大明王護摩供の参加者を登録・管理するシステムです。', '参加日・食事・希望部署を入力してください。']
+    },
+    updated: '更新: 2026-07-30',
+    action: { classic: '登録する', modern: '登録' }
+  },
+  {
     icon: '🔑',
     name: 'pwnana',
     englishName: 'Password Generator',
